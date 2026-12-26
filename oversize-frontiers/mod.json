@@ -1,0 +1,13 @@
+{
+  "name": "Oversize Frontiers (H–G)",
+  "description": "30 land templates for random maps. H, XH and G, with layouts for 2 to 8 players.",
+  "author": "Oversize Frontiers",
+  "version": "1.0",
+  "modType": "Templates",
+  "compatibility": {
+    "min": "1.7.0"
+  },
+  "templates": [
+    "config/oversize-frontiers/templates.json"
+  ]
+}
